@@ -1,0 +1,95 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R /F2 5 0 R /F3 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+7 0 obj
+<< /Length 3813 >>
+stream
+0.05 0.42 0.35 rg 36 706 540 56 re f
+BT /F2 20 Tf 1.00 1.00 1.00 rg 1 0 0 1 50 734 Tm (INVOICE) Tj ET
+BT /F1 10 Tf 0.88 0.96 0.94 rg 1 0 0 1 50 718 Tm (Invoice Management System | Official Financial Document) Tj ET
+BT /F2 13 Tf 1.00 1.00 1.00 rg 1 0 0 1 395 735 Tm (INV-2026-0001) Tj ET
+BT /F2 10 Tf 0.92 0.98 0.96 rg 1 0 0 1 395 718 Tm (STATUS: Overdue) Tj ET
+BT /F2 10 Tf 0.05 0.42 0.35 rg 1 0 0 1 40 682 Tm (BILL TO:) Tj ET
+BT /F2 11 Tf 0.10 0.10 0.10 rg 1 0 0 1 40 666 Tm (Apex Logistics Ltd) Tj ET
+BT /F1 9 Tf 0.25 0.25 0.25 rg 1 0 0 1 40 652 Tm (Attn: Sarah Jenkins | billing@apexlogistics.com) Tj ET
+BT /F1 9 Tf 0.25 0.25 0.25 rg 1 0 0 1 40 639 Tm (420 Harbor Blvd, Suite 300) Tj ET
+BT /F1 9 Tf 0.25 0.25 0.25 rg 1 0 0 1 40 626 Tm (Phone: +1-555-0142 | Tax ID: TAX-90412-US) Tj ET
+BT /F2 10 Tf 0.05 0.42 0.35 rg 1 0 0 1 385 682 Tm (INVOICE DETAILS:) Tj ET
+BT /F1 9 Tf 0.20 0.20 0.20 rg 1 0 0 1 385 666 Tm (Issue Date:) Tj ET
+BT /F3 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 475 666 Tm (2026-10-17) Tj ET
+BT /F1 9 Tf 0.20 0.20 0.20 rg 1 0 0 1 385 652 Tm (Due Date:) Tj ET
+BT /F3 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 475 652 Tm (2026-11-16) Tj ET
+BT /F1 9 Tf 0.20 0.20 0.20 rg 1 0 0 1 385 638 Tm (Terms:) Tj ET
+BT /F1 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 475 638 Tm (Net 30 Days) Tj ET
+0.05 0.42 0.35 rg 36 596 540 20 re f
+BT /F2 9 Tf 1.00 1.00 1.00 rg 1 0 0 1 42 602 Tm (Code) Tj ET
+BT /F2 9 Tf 1.00 1.00 1.00 rg 1 0 0 1 108 602 Tm (Description) Tj ET
+BT /F2 9 Tf 1.00 1.00 1.00 rg 1 0 0 1 345 602 Tm (Qty) Tj ET
+BT /F2 9 Tf 1.00 1.00 1.00 rg 1 0 0 1 395 602 Tm (Unit Price) Tj ET
+BT /F2 9 Tf 1.00 1.00 1.00 rg 1 0 0 1 488 602 Tm (Line Total) Tj ET
+BT /F3 8 Tf 0.15 0.15 0.15 rg 1 0 0 1 42 580 Tm (PRD-LIC) Tj ET
+BT /F1 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 108 580 Tm (Enterprise Annual Software License) Tj ET
+BT /F3 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 348 580 Tm (1) Tj ET
+BT /F3 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 395 580 Tm ($1,200.00) Tj ET
+BT /F3 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 488 580 Tm ($1,200.00) Tj ET
+0.95 0.97 0.96 rg 36 558 540 16 re f
+BT /F3 8 Tf 0.15 0.15 0.15 rg 1 0 0 1 42 563 Tm (SRV-CONS) Tj ET
+BT /F1 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 108 563 Tm (IT Systems Architecture Consulting \(Hour\)) Tj ET
+BT /F3 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 348 563 Tm (6) Tj ET
+BT /F3 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 395 563 Tm ($150.00) Tj ET
+BT /F3 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 488 563 Tm ($900.00) Tj ET
+0.75 0.80 0.78 RG 0.80 w 36 550 m 576 550 l S
+BT /F1 9 Tf 0.25 0.25 0.25 rg 1 0 0 1 365 528 Tm (Subtotal:) Tj ET
+BT /F3 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 488 528 Tm ($2,100.00) Tj ET
+BT /F1 9 Tf 0.25 0.25 0.25 rg 1 0 0 1 365 513 Tm (Discount:) Tj ET
+BT /F3 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 488 513 Tm ($100.00) Tj ET
+BT /F1 9 Tf 0.25 0.25 0.25 rg 1 0 0 1 365 498 Tm (Tax \(15.00%\):) Tj ET
+BT /F3 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 488 498 Tm ($300.00) Tj ET
+0.92 0.96 0.95 rg 360 476 216 18 re f
+BT /F2 10 Tf 0.05 0.42 0.35 rg 1 0 0 1 365 481 Tm (Grand Total:) Tj ET
+BT /F3 10 Tf 0.05 0.42 0.35 rg 1 0 0 1 488 481 Tm ($2,300.00) Tj ET
+BT /F1 9 Tf 0.25 0.25 0.25 rg 1 0 0 1 365 461 Tm (Amount Paid:) Tj ET
+BT /F3 9 Tf 0.10 0.10 0.10 rg 1 0 0 1 488 461 Tm ($1,000.00) Tj ET
+BT /F2 10 Tf 0.65 0.12 0.12 rg 1 0 0 1 365 444 Tm (Balance Due:) Tj ET
+BT /F3 10 Tf 0.65 0.12 0.12 rg 1 0 0 1 488 444 Tm ($1,300.00) Tj ET
+BT /F2 9 Tf 0.05 0.42 0.35 rg 1 0 0 1 40 528 Tm (NOTES:) Tj ET
+BT /F1 8 Tf 0.25 0.25 0.25 rg 1 0 0 1 40 514 Tm (Q3 Infrastructure Migration) Tj ET
+BT /F2 9 Tf 0.05 0.42 0.35 rg 1 0 0 1 40 490 Tm (RECORDED PAYMENTS:) Tj ET
+BT /F1 8 Tf 0.20 0.20 0.20 rg 1 0 0 1 40 476 Tm (#1 | 2026-10-27 | $1,000.00 | Bank Transfer | Ref: WIRE-88421) Tj ET
+0.80 0.84 0.82 RG 0.60 w 36 52 m 576 52 l S
+BT /F1 8 Tf 0.45 0.45 0.45 rg 1 0 0 1 40 38 Tm (Thank you for your business. Monetary values stored with exact DECIMAL\(12,2\) integer precision.) Tj ET
+
+endstream
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000267 00000 n 
+0000000337 00000 n 
+0000000412 00000 n 
+0000000480 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4345
+%%EOF
